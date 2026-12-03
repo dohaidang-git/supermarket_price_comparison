@@ -1,0 +1,5 @@
+Sale periods: 10h - 12h, 12h - 14h, 14h - 16h, 16h - 18h, 18h - 20h, 20h - 22h, 22h - 00h
+10h - 12h: loaded 156, extracted 156 DOM, 136 valid JSON records
+12h - 14h: loaded 142, extracted 142 DOM, 142 valid JSON records
+14h - 16h: loaded 156, extracted 156 DOM, 156 valid JSON records
+16h - 18h: loaded 154, extracted 154 DOM, 154 valid JSON records
