@@ -1,0 +1,35 @@
+{
+  "failure_details": [],
+  "failures": 0,
+  "global_dimension_retailers": [
+    "bachhoaxanh",
+    "go",
+    "lottemart",
+    "mmvietnam",
+    "winmart"
+  ],
+  "gold_dimension_manifest": "warehouse/gold/dimension_build/date=2026-07-20/run_id=20260720_060000/manifest.json",
+  "hudi_dimensions_materialized": true,
+  "hudi_facts_materialized": true,
+  "mapping_file": "warehouse/silver/product_identity_mapping/date=2026-07-20/run_id=20260720_060000/product_identity_mapping.jsonl",
+  "retailers_completed": [
+    "bachhoaxanh",
+    "go",
+    "lottemart",
+    "mmvietnam",
+    "winmart"
+  ],
+  "retailers_missing": [],
+  "retailers_requested": [
+    "bachhoaxanh",
+    "go",
+    "lottemart",
+    "mmvietnam",
+    "winmart"
+  ],
+  "run_date": "2026-07-20",
+  "run_id": "20260720_060000",
+  "spark_output_format": "hudi",
+  "status": "success",
+  "taxonomy_mapping_file": "warehouse/silver/category_taxonomy/date=2026-07-20/run_id=20260720_060000/category_mapping.jsonl"
+}
